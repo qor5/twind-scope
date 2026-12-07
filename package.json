@@ -35,7 +35,6 @@
   },
   "pnpm": {
     "overrides": {
-      "@vue/shared@<=3.5.40": "3.5.40",
       "source-map-js@<1.2.2": "1.2.2"
     }
   }
