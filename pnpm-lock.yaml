@@ -4,10 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@vue/shared@<3.5.46': 3.5.48
-  source-map-js@<1.2.2: 1.2.2
-
 importers:
 
   .:
@@ -32,14 +28,14 @@ importers:
         specifier: ^3.13.11
         version: 3.13.11
       terser:
-        specifier: ^5.40.0
-        version: 5.40.0
+        specifier: ^5.51.3
+        version: 5.51.3
       typescript:
         specifier: ~5.7.2
         version: 5.7.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(terser@5.40.0)
+        version: 6.4.6(terser@5.51.3)
       vite-plugin-cp:
         specifier: ^4.0.8
         version: 4.0.8
@@ -431,11 +427,11 @@ packages:
   '@vue/reactivity@3.1.5':
     resolution: {integrity: sha512-1tdfLmNjWG6t/CsPldh+foumYFo3cpyCHgBYQ34ylaMsJ+SNHQ1kApMIa8jN+i593zQuaw3AdWH0nJTARzCFhg==}
 
-  '@vue/shared@3.5.48':
-    resolution: {integrity: sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==}
+  '@vue/shared@3.1.5':
+    resolution: {integrity: sha512-oJ4F3TnvpXaQwZJNF3ZK+kLPHKarDmJjJ6jyzVNDKH9md1dptjC7lWR//jrGuLdek/U6iltWxqAnYOu8gCiOvA==}
 
-  acorn@8.14.1:
-    resolution: {integrity: sha512-OvQ/2pUDKmgfCg++xsTX1wGxfTaszcHVcTctW4UJB4hibJx2HXxxO5UmVgyjMa+ZDsiaf5wWLXYpRWMmBI0QHg==}
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -588,8 +584,8 @@ packages:
   style-vendorizer@2.2.3:
     resolution: {integrity: sha512-/VDRsWvQAgspVy9eATN3z6itKTuyg+jW1q6UoTCQCFRqPDw8bi3E1hXIKnGw5LvXS2AQPuJ7Af4auTLYeBOLEg==}
 
-  terser@5.40.0:
-    resolution: {integrity: sha512-cfeKl/jjwSR5ar7d0FGmave9hFGJT8obyo0z+CrQOylLDbk7X81nPU6vq9VORa5jU30SkDnT2FXjLbR8HLP+xA==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -879,11 +875,11 @@ snapshots:
 
   '@vue/reactivity@3.1.5':
     dependencies:
-      '@vue/shared': 3.5.48
+      '@vue/shared': 3.1.5
 
-  '@vue/shared@3.5.48': {}
+  '@vue/shared@3.1.5': {}
 
-  acorn@8.14.1: {}
+  acorn@8.19.2: {}
 
   alpinejs@3.14.9:
     dependencies:
@@ -1067,10 +1063,10 @@ snapshots:
 
   style-vendorizer@2.2.3: {}
 
-  terser@5.40.0:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.6
-      acorn: 8.14.1
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -1093,7 +1089,7 @@ snapshots:
       fs-extra: 11.3.0
       globby: 13.2.2
 
-  vite@6.4.6(terser@5.40.0):
+  vite@6.4.6(terser@5.51.3):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.5)
@@ -1103,4 +1099,4 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       fsevents: 2.3.3
-      terser: 5.40.0
+      terser: 5.51.3
